@@ -35,10 +35,6 @@ A professional complaint management system built with ASP.NET Web Forms for admi
 2. Build the solution (Ctrl+Shift+B)
 3. Run the project (F5)
 
-## Default Login Credentials
-
-- **Username**: admin
-- **Password**: admin123
 
 ## Notes
 
